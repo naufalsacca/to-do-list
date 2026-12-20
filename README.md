@@ -1,17 +1,6 @@
-# Daylist — To Do List (React + Tailwind CSS)
+# To Do List (React + Tailwind CSS)
 
 Aplikasi pengatur jadwal/tugas sederhana
-
-## Fitur
-
-- **Create:** menambahkan tugas baru.
-- **Read:** menampilkan daftar tugas dan ringkasan jumlah tugas.
-- **Update:** mengedit nama tugas serta menandai selesai/belum selesai.
-- **Delete:** menghapus tugas satu per satu atau menghapus semua tugas selesai.
-- Filter tugas (Semua, Aktif, Selesai).
-- Pencarian tugas.
-- Progress penyelesaian.
-- Penyimpanan otomatis setelah data berubah.
 
 ## Cara Menjalankan
 
